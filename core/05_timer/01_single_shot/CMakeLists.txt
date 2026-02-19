@@ -1,0 +1,5 @@
+qt_add_executable(core_timer_single_shot_answer answer.cpp)
+target_link_libraries(core_timer_single_shot_answer PRIVATE Qt6::Core)
+
+qt_add_executable(core_timer_single_shot_work work.cpp)
+target_link_libraries(core_timer_single_shot_work PRIVATE Qt6::Core)

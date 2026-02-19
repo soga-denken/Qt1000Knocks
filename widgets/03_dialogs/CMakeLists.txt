@@ -1,0 +1,3 @@
+add_subdirectory(01_message_box)
+add_subdirectory(02_input_dialog)
+add_subdirectory(03_file_dialog)

@@ -1,0 +1,5 @@
+add_subdirectory(01_basic)
+add_subdirectory(02_format)
+add_subdirectory(03_split_join)
+add_subdirectory(04_search)
+add_subdirectory(05_convert)

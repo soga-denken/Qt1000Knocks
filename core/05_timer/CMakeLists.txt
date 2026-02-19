@@ -1,0 +1,2 @@
+add_subdirectory(01_single_shot)
+add_subdirectory(02_repeat)

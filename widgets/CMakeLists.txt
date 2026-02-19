@@ -1,0 +1,5 @@
+add_subdirectory(01_hello_widget)
+add_subdirectory(02_layouts)
+add_subdirectory(03_dialogs)
+add_subdirectory(04_model_view)
+add_subdirectory(05_custom_widget)

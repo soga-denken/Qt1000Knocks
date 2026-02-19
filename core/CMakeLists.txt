@@ -1,0 +1,5 @@
+add_subdirectory(01_signals_slots)
+add_subdirectory(02_qstring)
+add_subdirectory(03_containers)
+add_subdirectory(04_file_io)
+add_subdirectory(05_timer)
